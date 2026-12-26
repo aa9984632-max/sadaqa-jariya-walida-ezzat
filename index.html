@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="صدقة جارية ودعاء لوالدة عزت محمد موافي">
+<title>صدقة جارية على روح أمي</title>
+<style>
+  *{box-sizing:border-box}
+  body{
+    font-family:Arial,sans-serif;margin:0;padding:18px;text-align:center;color:#fff;
+    background:radial-gradient(circle at top,#14532d 0%,#052e16 45%,#02120a 100%);
+    min-height:100vh;
+  }
+  .box{
+    max-width:580px;margin:18px auto;padding:34px 24px;border-radius:30px;
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(212,175,55,.65);
+    box-shadow:0 20px 50px rgba(0,0,0,.45), inset 0 0 30px rgba(212,175,55,.08);
+    backdrop-filter:blur(8px);
+  }
+  .moon{font-size:42px}
+  h1{color:#f6d365;font-size:24px;margin:8px 0}
+  .aya{
+    color:#fff7cc;font-size:24px;line-height:2.15;
+    background:rgba(0,0,0,.25);padding:18px;border-radius:20px;
+    border:1px solid rgba(246,211,101,.35);
+  }
+  .small{color:#cfe8d5;font-size:14px}
+  .label{color:#a7f3c7;font-size:18px;margin-top:24px}
+  .name{
+    font-size:32px;font-weight:bold;line-height:1.6;color:#fff;
+    text-shadow:0 2px 12px rgba(246,211,101,.45);
+  }
+  .date{
+    display:inline-block;margin:10px 0;padding:8px 20px;border-radius:50px;
+    background:linear-gradient(135deg,#d4af37,#f6d365);color:#1a2e1a;font-weight:bold;
+  }
+  p{font-size:18px;line-height:2;color:#eef7f0}
+  hr{border:0;height:1px;background:linear-gradient(to left,transparent,#d4af37,transparent);margin:26px 0}
+  .count{
+    width:110px;height:110px;line-height:110px;margin:14px auto;border-radius:50%;
+    font-size:42px;font-weight:bold;color:#f6d365;
+    border:2px solid #d4af37;background:rgba(0,0,0,.3);
+    box-shadow:0 0 25px rgba(212,175,55,.35);
+  }
+  button{
+    border:0;cursor:pointer;margin:7px;padding:15px 24px;border-radius:50px;
+    font-size:17px;font-weight:bold;color:#102016;
+    background:linear-gradient(135deg,#f6d365,#d4af37);
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+  }
+  button:active{transform:scale(.96)}
+  .reset{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <div class="moon">🌙</div>
+  <h1>بسم الله الرحمن الرحيم</h1>
+
+  <p class="aya">
+    ﴿ يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ ۝ ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً ۝ فَادْخُلِي فِي عِبَادِي ۝ وَادْخُلِي جَنَّتِي ﴾
+  </p>
+  <p class="small">سورة الفجر | الآيات 27 - 30</p>
+
+  <p class="label">صدقة جارية على روح المرحومة بإذن الله</p>
+  <div class="name">والدة عزت محمد موافي</div>
+
+  <p>توفيت إلى رحمة الله تعالى</p>
+  <div class="date">3 ديسمبر 2026</div>
+  <p>إنا لله وإنا إليه راجعون</p>
+
+  <hr>
+
+  <p>اللهم اغفر لها وارحمها، وعافها واعفُ عنها، وأكرم نُزلها، ووسّع مُدخلها، واغسلها بالماء والثلج والبرد، ونقّها من الخطايا كما يُنقّى الثوب الأبيض من الدنس.</p>
+
+  <p>اللهم اجعل قبرها روضةً من رياض الجنة، ولا تجعله حفرةً من حفر النار، اللهم آنسها في وحدتها، واجعلها من أهل الفردوس الأعلى بغير حساب ولا سابقة عذاب.</p>
+
+  <p>اللهم اجعل كل دعوة تُقال لها هنا نورًا في قبرها، ورفعةً في درجاتها، واجمعنا بها في جنات النعيم يا أرحم الراحمين.</p>
+
+  <hr>
+
+  <p>سبّح وادعُ لها 🤲</p>
+  <div class="count" id="count" aria-live="polite">0</div>
+
+  <button type="button" onclick="tasbeeh()">سبحان الله وبحمده</button>
+  <button type="button" onclick="tasbeeh()">اللهم اغفر لها وارحمها</button>
+  <br>
+  <button type="button" class="reset" onclick="document.getElementById('count').innerText=0">تصفير العداد</button>
+
+  <p class="small">لا تنسوها من صالح دعائكم</p>
+</div>
+
+<script>
+function tasbeeh(){
+  const c=document.getElementById('count');
+  c.innerText=Number(c.innerText)+1;
+}
+</script>
+
+</body>
+</html>
